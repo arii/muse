@@ -13,8 +13,16 @@ repo holds curated pushes of work in progress.
   - `projects/grasping-2026/` — language-conditioned grasping in simulation
     (VLM → SAM → grasp synthesis → motion planning → MuJoCo). See its
     README for the pipeline and container instructions.
+  - `projects/demo-video/`: offline pipeline that turns a repo and a narration script
+    into a short captioned demo video (Remotion, Kokoro voice). See its README for setup.
+  - `projects/fps-aerial/`: Relay Yard, a browser collection game with first-person
+    and aerial views. Static files, no build step.
+  - `projects/viam-hackathon-2026/`: planning notes for the Viam and MongoDB robot
+    hackathon (Oct 29-30, 2026). Documents only, no code.
 - `docs/planning/` — build plans and design docs.
 - `docs/progress/` — dated progress notes per milestone.
+
+README checked against the repository contents on 2026-12-29.
 
 ## Historical status (2026-10-22)
 
